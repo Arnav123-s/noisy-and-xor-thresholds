@@ -1,0 +1,10 @@
+Reliable computation with noisy AND and XOR
+Copyright 2026 Arnav Sinha
+
+This distribution includes a modified Lean declaration exporter derived
+from leanprover/lean4export (Apache License 2.0), commit
+5a9a355dc6c5fd82b69058d433e2ae2e8dfbf8fe. See tools/export/Main.lean
+for the changes. Upstream source: https://github.com/leanprover/lean4export
+
+Lean, Mathlib, their support packages and the Nanoda kernel are separate
+dependencies. Their source and binaries are not bundled in this project.

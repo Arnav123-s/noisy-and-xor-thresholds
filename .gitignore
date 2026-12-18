@@ -1,0 +1,7 @@
+/.lake/
+/.audit/
+/tools/export/.lake/
+__pycache__/
+*.pyc
+*.olean
+*.ilean

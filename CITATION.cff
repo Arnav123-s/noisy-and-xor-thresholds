@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the proof artifact when using this formalization."
+title: "Sharp Formula Thresholds and the Cost of Sharing for Noisy AND and XOR"
+type: software
+authors:
+  - family-names: Sinha
+    given-names: Arnav
+version: 1.0.0
+license: Apache-2.0
+keywords:
+  - reliable computation
+  - noisy circuits
+  - Boolean formulas
+  - Lean
+  - formal verification

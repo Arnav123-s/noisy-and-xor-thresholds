@@ -1,0 +1,6 @@
+name = "proof_export"
+
+[[lean_exe]]
+name = "emitproof"
+root = "Main"
+supportInterpreter = true
